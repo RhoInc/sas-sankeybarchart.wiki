@@ -2,7 +2,7 @@ Sankey diagrams provide a visual depiction of the magnitude of flow between node
 
 ![sas-sankeybarchart basic sankey diagram](https://github.com/RhoInc/sas-sankeybarchart/blob/master/img/sankey.png)
 
-The longitundal bar chart below depicts data that is collected on the number of risk factors that subjects exhibit at each of several study visits. You might collect data on risk factors when direct measurement of the disease of interest is invasive or cost-prohibitive. 
+The longitudinal bar chart below depicts data that is collected on the number of risk factors that subjects exhibit at each of several study visits. You might collect data on risk factors when direct measurement of the disease of interest is invasive or cost-prohibitive. 
 
 ![sas-sankeybarchart basic stacked bar chart](https://github.com/RhoInc/sas-sankeybarchart/blob/master/img/barchart.png)
 
