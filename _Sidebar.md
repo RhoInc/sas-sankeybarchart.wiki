@@ -1,4 +1,8 @@
-Getting Started
+[**Home**](Home)
 
-More Options
+**Examples**
+
+[Getting Started](Getting Started)
+
+[More Options](More Options)
 
