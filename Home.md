@@ -10,48 +10,4 @@ This repository allows for the creation of longitudinal stacked bar charts with 
 
 ![sas-sankeybarchart sankey bar chart](https://github.com/RhoInc/sas-sankeybarchart/blob/master/img/SankeyBarChart.png)
 
-The above Sankey Bar Chart is produced by the SAS<sup>&reg;</sup> macro [sankeybarchart.sas](https://github.com/RhoInc/sas-sankeybarchart/blob/master/src/sankeybarchart.sas). Here is what the SAS code looks like:
-
-```
-*------------------------------------------------------------;
-*---------- dummy data generation ----------;
-*------------------------------------------------------------;
-
-data dummy;
-   do subject = 1 to 100;
-      do visit = -1, 12, 30, 60;
-         random = rannor(1) + 0.5 + (visit+1)/30;
-         riskfactors = min(3,floor(abs(random)));
-         output;
-      end;
-   end;
-run;
-
-*------------------------------------------------------------;
-*---------- a complete macro call ----------;
-*------------------------------------------------------------;
-
-proc format;
-   value xfmt
-   1 = 'Baseline'
-   2 = 'Month 12'
-   3 = 'Month 30'
-   4 = 'Month 60'
-   ;
-run;
-
-options sasautos=("_your_macro_path_" sasautos);
-
-%sankeybarchart
-   (data=dummy
-   ,subject=subject
-   ,yvar=riskfactors
-   ,xvar=visit
-   ,yvarord=%quote(0, 1, 2, 3)
-   ,barwidth=0.45
-   ,xfmt=xfmt.
-   ,legendtitle=%quote(# of Risk Factors)
-   );
-```
-
-See the Getting Started page for a little more explanation about what some of the above macro parameters do.
+The above Sankey Bar Chart is produced by the SAS<sup>&reg;</sup> macro [sankeybarchart.sas](https://github.com/RhoInc/sas-sankeybarchart/blob/master/src/sankeybarchart.sas). See the [Getting Started](Getting Started) page for an illustration of how to use the macro.
