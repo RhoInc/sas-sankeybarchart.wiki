@@ -42,7 +42,7 @@ Using only these four inputs the macro will produce a basic Sankey bar chart.
 
 ![sas-sankeybarchart required parameters only](https://github.com/RhoInc/sas-sankeybarchart/blob/master/img/gs1.png)
 
-While this call did produce a plot, notice that the RISKFACTOR values are not well ordered in the legend. This is because the macro's default is to present data using the ORDER=DATA principle. Fortunately there is an optional parameter to override this default.
+While this call did produce a plot, notice that the RISKFACTOR values are not well ordered in the legend. This is because the macro's default is to present data using the ORDER=DATA principle. Fortunately there is an optional parameter to override this default (`yvarord=`).
 
 ```
 *------------------------------------------------------------;
@@ -60,7 +60,7 @@ While this call did produce a plot, notice that the RISKFACTOR values are not we
 
 ![sas-sankeybarchart adding yvarord](https://github.com/RhoInc/sas-sankeybarchart/blob/master/img/gs2.png)
 
-Several other parameters exist to further enhance the figure aesthetics, three of which are demonstrated below. See the macro header for complete documentation of all optional parameters.
+Several other parameters exist to further enhance the figure aesthetics, three of which (`barwidth=`, `xfmt=`, `legendtitle=`) are used to put finishing touches on the previous figure. 
 
 ```
 *------------------------------------------------------------;
@@ -89,3 +89,5 @@ run;
 ```
 
 ![sas-sankeybarchart more optional parameters](https://github.com/RhoInc/sas-sankeybarchart/blob/master/img/gs3.png)
+
+See the sankeybarchart.sas macro header for documentation of all other optional parameters.
