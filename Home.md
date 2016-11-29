@@ -10,4 +10,6 @@ This repository allows for the creation of longitudinal stacked bar charts with 
 
 ![sas-sankeybarchart sankey bar chart](https://github.com/RhoInc/sas-sankeybarchart/blob/master/img/SankeyBarChart.png)
 
-The above Sankey Bar Chart is produced by the SAS<sup>&reg;</sup> macro [sankeybarchart.sas](https://github.com/RhoInc/sas-sankeybarchart/blob/master/src/sankeybarchart.sas). See the [Getting Started](Getting Started) page for an illustration of how to use the macro.
+The above Sankey Bar Chart is produced by the SAS<sup>&reg;</sup> macro `%sankeybarchart`. 
+
+See the [Getting Started](Getting Started) page for an illustration of how to use the macro.
