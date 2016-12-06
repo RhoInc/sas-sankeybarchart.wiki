@@ -1,4 +1,4 @@
-**UNDER CONSTRUCTION**
+**----------UNDER CONSTRUCTION----------**
 
 At the 2016 SESUG conference there was a paper presented by Yichen Zhong titled [Sankey Diagram with Incomplete Data –
 From a Medical Research Perspective](http://www.lexjansen.com/sesug/2016/LS-142_Final_PDF.pdf). In this paper the author suggested several modifications to the original macro. These included:
