@@ -14,7 +14,8 @@ At the 2016 SESUG conference Yichen Zhong presented a follow-up paper titled [Sa
   a. The original macro removed subjects that did not have data at every time point.
 1. Allowing for the display of either frequencies or percents.  
   a. The original macro only allowed for percents.
-1. Allowing for the formatting of legend entries.
+1. Allowing for the formatting of legend entries.  
+  a. Not a feature of the original macro.
 
 With Yichen's permission this repository has been updated to incorporate the above suggestions as part of version 2.0. The new macro parameters include:
 
