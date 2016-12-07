@@ -1,5 +1,3 @@
-# Version 2.0
-
 This repository was originally published as part of a 2015 PharmaSUG paper by Shane Rosanbalm titled [Getting Sankey with Bar Charts](http://www.lexjansen.com/pharmasug/2015/DV/PharmaSUG-2015-DV07.pdf). 
 
 At the 2016 SESUG conference Yichen Zhong presented a follow-up paper titled [Sankey Diagram with Incomplete Data – From a Medical Research Perspective](http://www.lexjansen.com/sesug/2016/LS-142_Final_PDF.pdf). In this second paper the author suggested several enhancements to the original macro. These enhancements included:
