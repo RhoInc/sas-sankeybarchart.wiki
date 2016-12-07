@@ -72,11 +72,11 @@ run;
    );
 ```
 
-Version 1.0 uses complete cases and percents, so the y-axis runs to 100 and all bars are the same height.
+This version 1.0-style call uses complete cases and percents, so the y-axis runs to 100 and all bars are the same height.
 
 ![version 1.0 call](https://github.com/RhoInc/sas-sankeybarchart/blob/master/img/version1_0.png)
 
-Next we add three new parameters to the macro call: `completecases=no`, `stat=freq`, and `yfmt=response.`.
+Next we add three new parameters to the macro call to make it version 2.0-style: `completecases=no`, `stat=freq`, and `yfmt=response.`.
 
 ```
 proc format;
