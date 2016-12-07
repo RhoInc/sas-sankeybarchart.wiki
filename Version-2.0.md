@@ -47,7 +47,7 @@ data vert;
 run;
 ```
 
-First we use the macro without any of the new features (i.e., a version 1.0 call).
+First we use the macro without any of the new features (i.e., a version 1.0-style call).
 
 ```
 proc format;
@@ -74,7 +74,7 @@ This version 1.0-style call uses complete cases and percents, so the y-axis runs
 
 ![version 1.0 call](https://github.com/RhoInc/sas-sankeybarchart/blob/master/img/version1_0.png)
 
-Next we add three new parameters to the macro call to make it version 2.0-style: `completecases=no`, `stat=freq`, and `yfmt=response.`.
+Next we utilize three new macro parameters to make it a version 2.0-style call: `completecases=no`, `stat=freq`, and `yfmt=response.`.
 
 ```
 proc format;
