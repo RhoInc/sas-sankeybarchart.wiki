@@ -1,9 +1,3 @@
-**--------------------UNDER CONSTRUCTION--------------------**<br>
-**--------------------UNDER CONSTRUCTION--------------------**<br>
-**--------------------UNDER CONSTRUCTION--------------------**<br>
-**--------------------UNDER CONSTRUCTION--------------------**<br>
-**--------------------UNDER CONSTRUCTION--------------------**<br>
-
 # Version 2.0
 
 This repository was originally published as part of a 2015 PharmaSUG paper by Shane Rosanbalm titled [Getting Sankey with Bar Charts](http://www.lexjansen.com/pharmasug/2015/DV/PharmaSUG-2015-DV07.pdf). 
@@ -111,10 +105,3 @@ run;
 Because we used `completecases=no` the bars are different heights at each visit. Using `stat=freq` gives us counts instead of percents. Using `yfmt=response.` customizes the legend entries.
 
 ![version 2.0 call](https://github.com/RhoInc/sas-sankeybarchart/blob/master/img/version2_0.png)
-
-**--------------------UNDER CONSTRUCTION--------------------**<br>
-**--------------------UNDER CONSTRUCTION--------------------**<br>
-**--------------------UNDER CONSTRUCTION--------------------**<br>
-**--------------------UNDER CONSTRUCTION--------------------**<br>
-**--------------------UNDER CONSTRUCTION--------------------**<br>
-
