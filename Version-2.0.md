@@ -14,7 +14,7 @@ With Yichen's permission this repository has been updated to incorporate the abo
 * `completecases=`  
   * Whether or not to require non-missing `yvar` at all `xvar` values for a subject.
   * Default: `yes` (for backwards compatibility).
-  * Valid: `yes`|`no` (`no` does not exclude subjects with missing data).
+  * Valid: `yes`|`no` (specify `no` if missing data is OK).
 * `stat=`  
   * Show percents or frequencies on y-axis.
   * Default: `percent` (for backwards compatibility).
