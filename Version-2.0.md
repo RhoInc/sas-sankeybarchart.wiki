@@ -26,7 +26,7 @@ With Yichen's permission this repository has been updated to incorporate the abo
   * Default: unformatted values.
   * Gotcha: user-defined formats must utilize converted yvar values 1-N. 
 
-Let's provide a quick example that demonstrates all 3 features at once. We begin with some dummy data generation. The resulting dataset will have one record per SUBJECT and VISIT with an outcome of RESPONSE. We will delete some records so that `completecases=no` may be demonstrated.
+Let's provide a quick example that demonstrates all 3 features at once. We begin with some dummy data generation. The resulting dataset will have one record per SUBJECT and VISIT with an outcome of RESPONSE. We will then delete some records so that `completecases=no` may be demonstrated.
 
 ```
 *--- make complete data ---;
