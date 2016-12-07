@@ -114,4 +114,4 @@ Lastly, there is an option (`colorlist=`) to change the default colors.
 
 ![sas-sankeybarchart getting started](https://github.com/RhoInc/sas-sankeybarchart/blob/master/img/mo4.png)
 
-See the [sankeybarchart.sas](https://github.com/RhoInc/sas-sankeybarchart/blob/master/src/sankeybarchart.sas) macro header block more details all of the macro parameters.
+See the header block of the [sankeybarchart.sas](https://github.com/RhoInc/sas-sankeybarchart/blob/master/src/sankeybarchart.sas) macro for more details about the macro parameters.
