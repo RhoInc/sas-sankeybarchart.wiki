@@ -90,4 +90,4 @@ run;
 
 ![sas-sankeybarchart more optional parameters](https://github.com/RhoInc/sas-sankeybarchart/blob/master/img/gs3.png)
 
-See the [More Options](More Options) page for information about other optional parameters that are available in the macro.
+See the [More Options](https://github.com/RhoInc/sas-sankeybarchart/wiki/More-Options) page for information about other optional parameters that are available in the macro.
