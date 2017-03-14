@@ -1,6 +1,6 @@
 [**Home**](Home)
 
-[Getting Started](Getting Started)
+[Getting Started](https://github.com/RhoInc/sas-sankeybarchart/wiki/Getting-Started)
 
 [More Options](More Options)
 
