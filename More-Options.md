@@ -1,6 +1,6 @@
 Following are examples using additional optional parameters of the %SankeyBarChart macro.
 
-We begin by reproducing the [Getting Started](https://github.com/RhoInc/sas-sankeybarchart/wiki/Getting-Started) example. 
+We begin by reproducing the [Getting Started](Getting Started) example. 
 
 ```
 *------------------------------------------------------------;
